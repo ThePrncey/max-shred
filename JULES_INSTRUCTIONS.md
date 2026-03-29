@@ -9,6 +9,11 @@ You are tasked with building a mobile-first web application for the "MAX SHRED" 
 2. **`stitch_shred_screens/`**: This directory contains static HTML and CSS mockups generated via a visual design tool.
    * **IMPORTANT**: Treat these screens as **directional design inspiration**, not strict pixel-perfect requirements. They represent the client's desired look and feel, but they are missing various dynamic elements, edge cases, and logical states. Your primary objective is making the app functionally complete based on the PRD, using these inputs for the stylistic baseline.
 
+## ⚠️ Tricky Mechanics Warning
+The Month 2 & 3 workouts introduce some highly complex state-management quirks that are not represented in the Stitch mockups. Read the PRD carefully for these two specific edge cases:
+1. **The "Once Bitten" Penalty Swap:** (PRD Sec 4.3). Failing a 60-second rep target requires the app to permanently substitute that exercise slot with an easier penalty exercise for all subsequent rounds.
+2. **"Open Reps +30%" Dual-Timers:** (PRD Sec 6.8). This workout style requires a global elapsed timer AND an asynchronous, user-controllable play/pause 10-minute countdown for conditioning, essentially requiring the user to self-manage two parallel goals.
+
 ## Technical Architecture Expectations
 * **Framework**: You have the freedom to select an appropriate modern frontend framework (e.g., Next.js, React, SvelteKit, or Vue) that easily supports component reusability and dynamic state.
 * **Styling**: Adapt the CSS from the Stitch mocks into a maintainable format for your chosen framework (e.g., Tailwind, CSS Modules) as you piece together the UI.

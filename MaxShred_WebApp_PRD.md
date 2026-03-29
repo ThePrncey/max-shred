@@ -157,6 +157,14 @@ Every exercise in the EMOM circuits has a paired Fire Escape: an easier regressi
 
 -   All swap states reset to primary at the start of each new workout session.
 
+**4.3 The "Once Bitten" Penalty Mechanic**
+
+Used specifically during "Once Bitten" Black Widow parameters (Month 2). This functions as a mandatory penalty system similar to the Fire Escape, but with forced permanence and a fail-out condition.
+
+-   If a user fails to hit the required rep target (e.g., 20 reps) within the 60-second timer for a given exercise, they are considered "Bitten."
+-   **Penalty Substitution:** For all remaining rounds of that specific exercise slot, the primary exercise is permanently substituted with a designated, easier penalty exercise. The user cannot swap back.
+-   **Knock-out Condition:** If the user accumulates 4 bites total across the workout (meaning all 4 exercise slots have been permanently swapped to their penalty versions), the workout immediately ends.
+
 **5. Mobile Web App Architecture**
 
 **5.1 Platform and Target Hardware**
@@ -298,13 +306,13 @@ Same as Inferno but no rest between exercises. After Done on each exercise, the 
 
 **6.8 Open Reps Screen (+30%)**
 
-> **DECIDED: Elapsed timer running alongside the total rep goal. No automated counting. User sees how long they have been working and what the total goal is, and self-manages pacing.**
+> **DECIDED: Elapsed timer running alongside the total rep goal. No automated counting. User sees how long they have been working and what the total goal is, and self-manages pacing. Crucially, the conditioning component runs asynchronously.**
 
--   Screen shows: exercise name, total rep goal for this alarm level, elapsed time
-
--   User marks exercise complete with a Done button; moves to next exercise
-
--   Conditioning exercise (Mountain Climbers or KB Swings) shown with a fixed duration timer
+-   **Dual-Timer UX:** The screen must display two distinct running clocks:
+    1.  **Global Elapsed Timer:** Always running, tracking the total workout duration.
+    2.  **Conditioning Target Timer:** A 10-minute countdown clock specifically for the required conditioning movements (e.g., Mountain Climbers). The user manually starts and pauses this timer when they switch between strength sets and conditioning "breaks."
+-   Screen shows: active strength exercise name, total rep goals for this alarm level, and the dual-timer interface.
+-   User completes reps in a free-form manner, managing their own splits between strength requirements and closing out the 10-minute conditioning bank.
 
 **7. Exercise Reference Videos**
 
