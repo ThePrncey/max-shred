@@ -22,7 +22,7 @@ The Month 2 & 3 workouts introduce some highly complex state-management quirks t
 
 ## Getting Started
 1. Review the core data structures outlined in `MaxShred_WebApp_PRD.md` (Section 10).
-2. Begin by building the **Phase 1: MVP - Day 1 Proof of Concept** (Section 11.1). This requires establishing the main router, the global state, and the complex "Mobilization Circuit Descending Reps" timer engine.
-3. Only once Day 1 is structurally sound and functionally verified should you begin expanding the app to track the rest of the 90-day program.
+2. **Build the Entire Program Experience:** Your objective is to build the application from start to finish, constructing all elements of the 90-day structural plan.
+3. Build the core EMOM timers, state persistence, all workout engines (Mobilization, Incineration, Inferno), and the specialized Heatwave and Black Widow tracking flows as detailed in the PRD. Ensure all 90 days are supported.
 
 *Good luck building!*
