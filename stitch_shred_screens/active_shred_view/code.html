@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Active Shred View</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Custom massive timer typography */
+        .text-massive-timer {
+            font-size: clamp(80px, 25vw, 120px);
+            letter-spacing: -0.04em;
+            line-height: 1;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f96706",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#000000", /* Absolute black for OLED */
+                        "surface": "#1C1C1E",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark text-white font-display antialiased h-screen overflow-hidden flex flex-col">
+<!-- Top 40%: Hero Video Header -->
+<div class="relative w-full h-[353px] shrink-0 bg-surface flex items-center justify-center overflow-hidden">
+<!-- Placeholder for looping video -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="muscular athlete performing explosive plyometric pushups in a dark gritty gym with dramatic dramatic lighting and sweat" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAyYJ-9d4mTqTKKe9I4kyYVgLyhOjbWR6IAVX-KvN576EIXDFPdwdOasgCCBvTapgbe5mISPPgDNthJ3reYJfeKzEdV-POJ9cSydL6i7LA_IuwmeNNCGvtNQHkVWB2LRivrHPl7JVi7tzb7Us9vkdbJJN5arEg3WIG1MuD9JAO0gS2nJTWCtwho3aPZE2lUN3N-X2kE8E0OxI9a9fYUaXlM9u0WSEgZ5-wshOzb6tjPQTqSRjJHmyl0Z0uHiXdtfiHetf_K7QkNl2g');">
+</div>
+<!-- Gradient overlay for text legibility at bottom of video -->
+<div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-background-dark to-transparent"></div>
+<!-- Exercise Name overlaying the video bottom -->
+<div class="absolute bottom-4 left-0 right-0 px-6 text-center">
+<h2 class="text-2xl font-extrabold tracking-tight text-white uppercase drop-shadow-md">
+                Explosive Pushups
+            </h2>
+<p class="text-sm font-semibold tracking-widest text-gray-400 uppercase mt-1">
+                Set 3 of 5
+            </p>
+</div>
+</div>
+<!-- Middle 40%: Dominant Timer -->
+<div class="flex-1 flex flex-col items-center justify-center relative">
+<!-- High-visibility progress ring container -->
+<div class="relative w-full max-w-sm aspect-square flex items-center justify-center">
+<!-- SVG Progress Ring -->
+<svg class="absolute inset-0 w-full h-full -rotate-90 transform pointer-events-none" viewbox="0 0 100 100">
+<!-- Background track -->
+<circle cx="50" cy="50" fill="none" r="45" stroke="#1C1C1E" stroke-width="2"></circle>
+<!-- Active progress -->
+<circle cx="50" cy="50" fill="none" r="45" stroke="#f96706" stroke-dasharray="283" stroke-dashoffset="70" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<!-- Massive Timer Text -->
+<div class="relative z-10 flex flex-col items-center">
+<span class="text-massive-timer font-bold text-white font-mono tabular-nums">00:45</span>
+</div>
+</div>
+</div>
+<!-- Bottom 20%: Controls -->
+<div class="h-[176px] shrink-0 flex items-center justify-between px-6 pb-8">
+<!-- Fire Escape Button (Left) -->
+<button class="flex items-center gap-2 bg-surface hover:bg-surface/80 active:bg-surface/60 transition-colors h-14 px-6 rounded-full border border-surface shadow-lg">
+<span class="material-symbols-outlined text-primary" data-icon="local_fire_department" data-weight="fill" style="font-variation-settings: 'FILL' 1;">
+                local_fire_department
+            </span>
+<span class="text-primary font-bold text-lg tracking-wide uppercase">
+                Escape
+            </span>
+</button>
+<!-- Massive Play/Pause Button (Right) -->
+<button class="flex items-center justify-center bg-primary hover:bg-primary/90 active:bg-primary/80 transition-transform active:scale-95 w-20 h-20 rounded-full shadow-[0_0_30px_rgba(249,103,6,0.3)]">
+<span class="material-symbols-outlined text-white text-5xl" data-icon="pause" data-weight="fill" style="font-variation-settings: 'FILL' 1; font-size: 40px;">
+                pause
+            </span>
+</button>
+</div>
+</body></html>

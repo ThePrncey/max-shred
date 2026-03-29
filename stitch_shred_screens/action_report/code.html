@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Action Report</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f96706",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                        "surface": "#1C1C1E",
+                        "black-true": "#000000"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Metric Font Setup */
+        .font-metric {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            letter-spacing: -0.04em;
+        }
+
+        /* SVG Circle Progress */
+        .progress-ring__circle {
+            transition: stroke-dashoffset 1s ease-in-out;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col relative overflow-x-hidden bg-black-true pb-24">
+<!-- Header (Custom minimal back) -->
+<header class="flex items-center p-6 justify-between shrink-0">
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-surface text-white">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">close</span>
+</button>
+<h1 class="text-white text-sm font-bold tracking-[0.06em] uppercase">Action Report</h1>
+<div class="w-12"></div> <!-- Spacer -->
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col items-center px-6 pt-4 pb-8 space-y-12">
+<!-- Massive Completion Ring -->
+<section class="flex flex-col items-center justify-center w-full relative">
+<div class="relative w-64 h-64 flex items-center justify-center">
+<!-- Background Ring -->
+<svg class="w-full h-full absolute inset-0" viewbox="0 0 100 100">
+<circle class="text-surface stroke-current" cx="50" cy="50" fill="transparent" r="46" stroke-width="6"></circle>
+<!-- Progress Ring -->
+<circle class="text-primary stroke-current progress-ring__circle" cx="50" cy="50" fill="transparent" r="46" stroke-dasharray="289" stroke-dashoffset="30" stroke-linecap="round" stroke-width="6" style="filter: drop-shadow(0 0 8px rgba(249,103,6,0.5));"></circle>
+</svg>
+<!-- Center Data -->
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<p class="text-muted text-sm font-semibold uppercase tracking-widest text-gray-400 mb-1">Total Time</p>
+<p class="font-metric text-5xl font-bold text-white leading-none">45:20</p>
+<p class="text-primary text-sm font-medium mt-2">Target: 45:00</p>
+</div>
+</div>
+<h2 class="mt-8 text-3xl font-extrabold text-white tracking-tight uppercase">Protocol Complete</h2>
+</section>
+<!-- Stat Grid -->
+<section class="w-full grid grid-cols-2 gap-4">
+<!-- Card: Active Time -->
+<div class="bg-surface rounded-xl p-6 flex flex-col justify-between aspect-square">
+<p class="text-gray-400 text-sm font-semibold uppercase tracking-widest">Active</p>
+<p class="font-metric text-4xl font-bold text-white mt-auto">32:10</p>
+</div>
+<!-- Card: Rest Time -->
+<div class="bg-surface rounded-xl p-6 flex flex-col justify-between aspect-square">
+<p class="text-gray-400 text-sm font-semibold uppercase tracking-widest">Rest</p>
+<p class="font-metric text-4xl font-bold text-[#0A84FF] mt-auto">13:10</p>
+</div>
+<!-- Card: Fire Escapes (Full Width) -->
+<div class="bg-surface rounded-xl p-6 col-span-2 flex items-center justify-between">
+<div>
+<p class="text-gray-400 text-sm font-semibold uppercase tracking-widest">Fire Escapes Used</p>
+<p class="text-gray-500 text-xs mt-1">Difficulty scaled down</p>
+</div>
+<p class="font-metric text-5xl font-bold text-white">2</p>
+</div>
+</section>
+</main>
+<!-- Pinned Bottom Action -->
+<div class="fixed bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black-true via-black-true to-transparent">
+<button class="w-full h-16 bg-surface hover:bg-gray-800 text-white font-bold text-lg rounded-xl flex items-center justify-center transition-colors">
+            FINISH PROTOCOL
+        </button>
+</div>
+</body></html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fire Escape Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF6400",
+                        "background": "#000000",
+                        "surface": "#1C1C1E",
+                        "text": "#FFFFFF",
+                        "muted": "#8E8E93",
+                        "recovery": "#0A84FF"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "mono": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "sm": "8px",
+                        "md": "16px",
+                        "lg": "32px",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "4": "16px",
+                        "8": "32px",
+                        "12": "48px"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+            color: #FFFFFF;
+            margin: 0;
+            padding: 0;
+        }
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-text min-h-screen relative overflow-hidden flex flex-col justify-end">
+<!-- Simulated Background (Active Shred View Paused) -->
+<div class="absolute inset-0 z-0">
+<div class="h-[353px] w-full bg-surface relative overflow-hidden">
+<img alt="male athlete performing intense pushups in dark gritty gym setting" class="w-full h-full object-cover opacity-50 grayscale" data-alt="male athlete performing intense pushups in dark gritty gym setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0hANTcq074LhSErnN1w3xmqeQ-y0F0bs8-wqL0_YOv5nW6iBKiCi18NFNnQXC8e5rNbp-cKMxudhMnaP5oCwOuru5tKFeamgWcd6CZMtdDS5ZJOc7bMZaggb8Trl3_xePmcSQZy35KPX5pNOytQvst_xDImEQqEgdBF-sQKmB_f_1etzR5gdvW2UKdVYwBrXMlkqDL6r6DGNI5IsphQe3CwhUUglplhUZITYEMKo_lKJ4MkC6v0S8AyPkYtqjsuiB4x7jz4wuToI"/>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-background"></div>
+</div>
+<div class="flex flex-col items-center justify-center h-[353px]">
+<span class="font-mono text-[120px] font-bold text-text tracking-[-0.04em] leading-none opacity-50">00:42</span>
+</div>
+</div>
+<!-- Fire Escape Menu Modal Overlay -->
+<div class="relative z-10 w-full h-full flex flex-col justify-end bg-background/40 backdrop-blur-[20px]">
+<!-- Bottom Sheet -->
+<div class="flex flex-col items-stretch bg-surface rounded-t-lg w-full h-[530px] pb-8 pt-2">
+<!-- Handle -->
+<button class="flex h-6 w-full items-center justify-center mb-2 focus:outline-none">
+<div class="h-1.5 w-12 rounded-full bg-muted/40"></div>
+</button>
+<div class="flex-1 flex flex-col px-6">
+<!-- Header -->
+<div class="flex items-center justify-between mb-8">
+<h1 class="text-text text-[32px] font-extrabold leading-tight tracking-[-0.02em]">
+                        FIRE ESCAPE
+                    </h1>
+<button class="w-10 h-10 rounded-full bg-background flex items-center justify-center text-muted hover:text-text transition-colors">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<p class="text-muted text-[18px] font-medium mb-6">Scale down current exercise difficulty.</p>
+<!-- Options List -->
+<div class="flex flex-col gap-4 overflow-y-auto pb-6">
+<!-- Current Tier -->
+<label class="flex items-center gap-4 rounded-md bg-background border-2 border-primary p-4 cursor-pointer relative overflow-hidden">
+<input checked="" class="peer sr-only" name="fire-escape-tier" type="radio"/>
+<div class="flex flex-col grow z-10">
+<div class="flex items-center gap-3 mb-1">
+<span class="w-2.5 h-2.5 rounded-full bg-primary shadow-[0_0_8px_rgba(255,100,0,0.8)]"></span>
+<p class="text-text text-[20px] font-bold tracking-tight">Standard Pushups</p>
+</div>
+<p class="text-primary text-[14px] font-semibold uppercase tracking-[0.06em] pl-5">Current Level</p>
+</div>
+<span class="material-symbols-outlined text-primary z-10 text-[28px]" data-icon="check_circle">check_circle</span>
+<div class="absolute inset-0 bg-primary/10 peer-checked:block hidden"></div>
+</label>
+<!-- Tier -1 -->
+<label class="flex items-center gap-4 rounded-md bg-background border border-surface p-4 cursor-pointer hover:border-muted/50 transition-colors">
+<input class="peer sr-only" name="fire-escape-tier" type="radio"/>
+<div class="flex flex-col grow">
+<div class="flex items-center gap-3 mb-1">
+<span class="w-2.5 h-2.5 rounded-full bg-transparent border border-muted"></span>
+<p class="text-text text-[20px] font-bold tracking-tight">Knee Pushups</p>
+</div>
+<p class="text-muted text-[14px] font-semibold uppercase tracking-[0.06em] pl-5">Scale Down 1 Tier</p>
+</div>
+</label>
+<!-- Tier -2 -->
+<label class="flex items-center gap-4 rounded-md bg-background border border-surface p-4 cursor-pointer hover:border-muted/50 transition-colors">
+<input class="peer sr-only" name="fire-escape-tier" type="radio"/>
+<div class="flex flex-col grow">
+<div class="flex items-center gap-3 mb-1">
+<span class="w-2.5 h-2.5 rounded-full bg-transparent border border-muted"></span>
+<p class="text-text text-[20px] font-bold tracking-tight">Wall Pushups</p>
+</div>
+<p class="text-muted text-[14px] font-semibold uppercase tracking-[0.06em] pl-5">Scale Down 2 Tiers</p>
+</div>
+</label>
+</div>
+</div>
+</div>
+</div>
+</body></html>

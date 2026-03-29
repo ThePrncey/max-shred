@@ -1,0 +1,23 @@
+# Max Shred - Mobile Web App Instructions
+
+Hello Jules!
+
+You are tasked with building a mobile-first web application for the "MAX SHRED" fitness program. The goal is to provide a responsive, performant, and reliable web app suitable for smartphone browsers (iOS Safari, Android Chrome).
+
+## Key Resources
+1. **`MaxShred_WebApp_PRD.md`**: This is the source of truth for all business and program logic. It details the daily structure, workout engines, alarm systems, timer intervals, data models, and feature scopes.
+2. **`stitch_shred_screens/`**: This directory contains static HTML and CSS mockups generated via a visual design tool.
+   * **IMPORTANT**: Treat these screens as **directional design inspiration**, not strict pixel-perfect requirements. They represent the client's desired look and feel, but they are missing various dynamic elements, edge cases, and logical states. Your primary objective is making the app functionally complete based on the PRD, using these inputs for the stylistic baseline.
+
+## Technical Architecture Expectations
+* **Framework**: You have the freedom to select an appropriate modern frontend framework (e.g., Next.js, React, SvelteKit, or Vue) that easily supports component reusability and dynamic state.
+* **Styling**: Adapt the CSS from the Stitch mocks into a maintainable format for your chosen framework (e.g., Tailwind, CSS Modules) as you piece together the UI.
+* **Storage**: There is no backend database. All state must be preserved locally via `localStorage` or `IndexedDB` (e.g., saving user's current day, global alarm level, and workout completion logs).
+* **Feedback Mechanism**: As per the PRD, use standard Web Audio API (beeps) and `navigator.vibrate` (where supported) to signal workout transitions.
+
+## Getting Started
+1. Review the core data structures outlined in `MaxShred_WebApp_PRD.md` (Section 10).
+2. Begin by building the **Phase 1: MVP - Day 1 Proof of Concept** (Section 11.1). This requires establishing the main router, the global state, and the complex "Mobilization Circuit Descending Reps" timer engine.
+3. Only once Day 1 is structurally sound and functionally verified should you begin expanding the app to track the rest of the 90-day program.
+
+*Good luck building!*
